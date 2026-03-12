@@ -1,0 +1,49 @@
+<!--
+  IDR — Institute of Digital Risk
+  Logo Design Rationale:
+  
+  The isometric cube symbolizes structured risk frameworks, resilience, and layered defense —
+  core pillars of digital risk management. Its three visible faces represent the three dimensions
+  of IDR's work: Academy, Innovation, and Advisory.
+  
+  Orange (#FF6A00) conveys energy, urgency, and forward momentum — essential qualities in
+  cybersecurity and risk response. Black (#111111) grounds the brand in authority and
+  professionalism, while white provides clarity and openness.
+  
+  Inter is chosen for its geometric precision and excellent screen readability at all sizes,
+  aligning with IDR's tech-forward, institutional identity.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&amp;display=swap');
+    </style>
+  </defs>
+
+  <!-- ========== ICON ONLY (centered at x=80, y=100) ========== -->
+  <!-- Isometric Cube -->
+  <g id="idr-icon" transform="translate(80, 100)">
+    <!-- Top face -->
+    <polygon points="0,-50 50,-25 0,0 -50,-25" fill="#FF6A00"/>
+    <!-- Left face -->
+    <polygon points="-50,-25 0,0 0,50 -50,25" fill="#111111"/>
+    <!-- Right face -->
+    <polygon points="0,0 50,-25 50,25 0,50" fill="#CC5500"/>
+    <!-- Subtle inner grid lines on top face for "framework" feel -->
+    <line x1="-25" y1="-37.5" x2="25" y2="-12.5" stroke="rgba(255,255,255,0.25)" stroke-width="0.8"/>
+    <line x1="0" y1="-25" x2="0" y2="0" stroke="rgba(255,255,255,0.25)" stroke-width="0.8"/>
+    <!-- Inner edge highlight -->
+    <line x1="0" y1="0" x2="0" y2="50" stroke="rgba(255,255,255,0.08)" stroke-width="0.5"/>
+  </g>
+
+  <!-- ========== ICON + TEXT VERSION ========== -->
+  <g id="idr-full" transform="translate(180, 55)">
+    <!-- Primary text: IDR -->
+    <text x="0" y="38" font-family="'Inter', sans-serif" font-weight="800" font-size="48" fill="#111111" letter-spacing="-1">IDR</text>
+    <!-- Secondary text: Institute of Digital Risk -->
+    <text x="0" y="62" font-family="'Inter', sans-serif" font-weight="400" font-size="14" fill="#666666" letter-spacing="2.5">INSTITUTE OF DIGITAL RISK</text>
+  </g>
+
+  <!-- Orange accent bar -->
+  <rect x="180" y="100" width="40" height="3" rx="1.5" fill="#FF6A00"/>
+</svg>

@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Institute of Digital Risk — Advancing the Future of Digital Risk</title>
+
+  <!-- SEO Meta -->
+  <meta name="description" content="IDR trains and deploys digital risk practitioners by combining academic insight with real-world industry collaboration. Explore programmes in cyber risk, AI governance, and digital resilience.">
+  <meta name="author" content="Institute of Digital Risk">
+  <meta name="keywords" content="digital risk, cybersecurity, AI governance, cyber risk training, NIST, ISO 27001, NIS2, risk management, digital resilience">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Institute of Digital Risk — Advancing the Future of Digital Risk">
+  <meta property="og:description" content="IDR trains and deploys digital risk practitioners by combining academic insight with real-world industry collaboration.">
+  <meta property="og:url" content="https://idr.institute">
+  <meta property="og:site_name" content="Institute of Digital Risk">
+  <meta property="og:image" content="https://idr.institute/og-image.png">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Institute of Digital Risk">
+  <meta name="twitter:description" content="Training the next generation of digital risk professionals.">
+  <meta name="twitter:image" content="https://idr.institute/og-image.png">
+
+  <!-- Performance: preconnect + preload fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap"></noscript>
+
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Skip-to-content (Accessibility) -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ======================== PAGE LOADER ======================== -->
+  <div class="page-loader" id="pageLoader" role="status" aria-label="Loading page">
+    <div style="text-align:center">
+      <div class="loader-cube">
+        <svg viewBox="0 0 100 100" width="80" height="80" aria-hidden="true">
+          <polygon points="50,10 90,30 50,50 10,30" fill="#FF6A00"/>
+          <polygon points="10,30 50,50 50,90 10,70" fill="#111111"/>
+          <polygon points="50,50 90,30 90,70 50,90" fill="#CC5500"/>
+          <line x1="30" y1="20" x2="70" y2="40" stroke="rgba(255,255,255,0.2)" stroke-width="0.8"/>
+          <line x1="50" y1="30" x2="50" y2="50" stroke="rgba(255,255,255,0.2)" stroke-width="0.8"/>
+        </svg>
+      </div>
+      <div class="loader-text" aria-hidden="true">Loading IDR</div>
+    </div>
+  </div>
+
+  <!-- ======================== SCROLL PROGRESS ======================== -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ======================== NAVIGATION ======================== -->
+  <header class="navbar" id="navbar" role="banner">
+    <nav class="nav-inner" aria-label="Primary Navigation">
+      <a href="#home" class="nav-logo" aria-label="IDR — Institute of Digital Risk, return to top">
+        <svg viewBox="0 0 100 100" width="36" height="36" aria-hidden="true">
+          <polygon points="50,10 90,30 50,50 10,30" fill="#FF6A00"/>
+          <polygon points="10,30 50,50 50,90 10,70" fill="#111111"/>
+          <polygon points="50,50 90,30 90,70 50,90" fill="#CC5500"/>
+          <line x1="30" y1="20" x2="70" y2="40" stroke="rgba(255,255,255,0.2)" stroke-width="0.8"/>
+          <line x1="50" y1="30" x2="50" y2="50" stroke="rgba(255,255,255,0.2)" stroke-width="0.8"/>
+        </svg>
+        <span class="nav-logo-text">
+          <span class="logo-idr">IDR</span>
+          <span class="logo-full">Institute of Digital Risk</span>
+        </span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#programs">Programmes</a></li>
+        <li><a href="#innovation">Research &amp; Innovation</a></li>
+        <li><a href="#community">Community</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+        </li>
+        <li><a href="#contact" class="btn btn-primary nav-cta">Register Interest</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- ======================== HERO ======================== -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-grid"></div>
+      </div>
+
+      <div class="hero-decoration" aria-hidden="true">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+          <polygon points="100,20 180,60 100,100 20,60" fill="none" stroke="rgba(255,106,0,0.4)" stroke-width="1"/>
+          <polygon points="20,60 100,100 100,180 20,140" fill="none" stroke="rgba(255,106,0,0.2)" stroke-width="1"/>
+          <polygon points="100,100 180,60 180,140 100,180" fill="none" stroke="rgba(255,106,0,0.3)" stroke-width="1"/>
+          <polygon points="100,50 140,70 100,90 60,70" fill="none" stroke="rgba(255,106,0,0.15)" stroke-width="0.5"/>
+          <polygon points="60,70 100,90 100,130 60,110" fill="none" stroke="rgba(255,106,0,0.1)" stroke-width="0.5"/>
+          <polygon points="100,90 140,70 140,110 100,130" fill="none" stroke="rgba(255,106,0,0.12)" stroke-width="0.5"/>
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-label">
+            <span class="dot" aria-hidden="true"></span>
+            Industry-Led Training Institute
+          </div>
+          <h1 id="hero-heading">Advancing the Future of <span class="highlight">Digital Risk</span></h1>
+          <p class="hero-subtitle">
+            IDR trains and deploys digital risk practitioners by combining academic insight with real-world industry collaboration.
+          </p>
+          <div class="hero-buttons">
+            <a href="#programs" class="btn btn-primary" aria-label="Explore our programmes">
+              Explore Programmes
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-outline-white" aria-label="Hire our trained talent">Hire Talent</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== PARTNERS ======================== -->
+    <section class="partners" id="partners" aria-labelledby="partners-heading">
+      <div class="container">
+        <div class="partners-header fade-in">
+          <p id="partners-heading">Trusted by Leading Institutions</p>
+        </div>
+        <div class="partners-logos fade-in" role="list" aria-label="Partner organisations">
+          <span class="partner-logo" role="listitem">Barclays</span>
+          <span class="partner-logo" role="listitem">HSBC</span>
+          <span class="partner-logo" role="listitem">Deloitte</span>
+          <span class="partner-logo" role="listitem">IBM</span>
+          <span class="partner-logo" role="listitem">Accenture</span>
+          <span class="partner-logo" role="listitem">PwC</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== ABOUT ======================== -->
+    <section class="about" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-content fade-in-left">
+            <span class="section-label">About IDR</span>
+            <h2 class="section-title" id="about-heading">Building the Next Generation of Risk Professionals</h2>
+            <p>
+              The Institute of Digital Risk (IDR) is an industry-led training and deployment institute preparing professionals for the most critical roles in digital risk, cybersecurity, and AI governance. By bridging the gap between academic theory and real-world application, IDR delivers programmes designed in collaboration with leading universities and industry partners.
+            </p>
+            <p>
+              Our focus spans high-consequence sectors — from financial services and critical national infrastructure to healthcare and government. Through structured bootcamps, live industry projects, and a growing innovation lab, we build practitioners who are not only technically proficient but operationally ready to deploy from day one.
+            </p>
+          </div>
+          <div class="about-stats fade-in-right" role="list" aria-label="Key statistics">
+            <div class="stat-card" role="listitem">
+              <div class="stat-number" data-count="500" data-suffix="+">0</div>
+              <div class="stat-label">Practitioners Trained</div>
+            </div>
+            <div class="stat-card" role="listitem">
+              <div class="stat-number" data-count="40" data-suffix="+">0</div>
+              <div class="stat-label">Industry Partners</div>
+            </div>
+            <div class="stat-card" role="listitem">
+              <div class="stat-number" data-count="95" data-suffix="%">0</div>
+              <div class="stat-label">Employment Rate</div>
+            </div>
+            <div class="stat-card" role="listitem">
+              <div class="stat-number" data-count="12" data-suffix="">0</div>
+              <div class="stat-label">University Partners</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== SERVICE PILLARS ======================== -->
+    <section class="services" id="programs" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="services-header fade-in">
+          <span class="section-label">Our Programmes &amp; Services</span>
+          <h2 class="section-title" id="services-heading">Core Pillars of Excellence</h2>
+          <p class="section-subtitle">
+            IDR operates across three interconnected pillars — Academy, Innovation, and Advisory — to create a complete ecosystem for digital risk excellence.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card fade-in" tabindex="0" aria-label="Academy programme">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <h3>Academy</h3>
+            <p>Intensive bootcamps and structured training programmes for students and professionals in digital risk, cyber security, and AI governance — designed with industry input and delivered with academic rigour.</p>
+          </div>
+
+          <div class="service-card fade-in" id="innovation" tabindex="0" aria-label="Innovation and incubation programme">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+            </div>
+            <h3>Innovation &amp; Incubation</h3>
+            <p>Research and development in emerging areas including AI governance frameworks, future risk models, and digital resilience strategies — turning cutting-edge research into deployable solutions.</p>
+          </div>
+
+          <div class="service-card fade-in" tabindex="0" aria-label="Advisory services">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/></svg>
+            </div>
+            <h3>Advisory Services</h3>
+            <p>Helping organisations implement and operationalise key frameworks including NIST Cybersecurity Framework, ISO 27001, and NIS2 — with hands-on support from experienced practitioners.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== PROGRAMMES DETAIL ======================== -->
+    <section class="programs-detail" id="programmes-detail" aria-labelledby="programmes-heading">
+      <div class="container">
+        <div class="services-header fade-in">
+          <span class="section-label">Featured Programmes</span>
+          <h2 class="section-title" id="programmes-heading">Specialised Training Tracks</h2>
+          <p class="section-subtitle">
+            Industry-designed programmes that prepare you for high-impact roles in digital risk and cybersecurity.
+          </p>
+        </div>
+
+        <div class="programs-grid">
+          <div class="program-card fade-in" tabindex="0">
+            <span class="program-badge">Bootcamp</span>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Cyber Risk Bootcamp</h3>
+            <p>Intensive training programme for cybersecurity risk management, threat modelling, and governance — built for professionals entering or advancing in the field.</p>
+            <div class="expand-content" id="expand-bootcamp">
+              <h4>Programme Overview</h4>
+              <p>Our 12-week immersive Cyber Risk Bootcamp equips professionals with hands-on skills in threat modelling, vulnerability assessment, and risk governance. Delivered in partnership with industry leaders, the bootcamp covers NIST Cybersecurity Framework, ISO 27001, and operational risk management for high-consequence sectors.</p>
+              <h4>Who It's For</h4>
+              <p>Career changers, IT professionals seeking risk specialisation, and recent graduates with a technical background looking to enter the cybersecurity field.</p>
+              <h4>Key Outcomes</h4>
+              <ul>
+                <li>Certified proficiency in NIST CSF and ISO 27001</li>
+                <li>Live industry project experience</li>
+                <li>Direct access to hiring partners upon completion</li>
+                <li>Mentorship from senior risk practitioners</li>
+              </ul>
+            </div>
+            <button type="button" class="expand-toggle btn btn-secondary" aria-expanded="false" aria-controls="expand-bootcamp">Learn More</button>
+          </div>
+
+          <div class="program-card fade-in" tabindex="0">
+            <span class="program-badge">Fellowship</span>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            </div>
+            <h3>AI Governance Fellowship</h3>
+            <p>Advanced programme focused on responsible AI frameworks, regulatory compliance, and ethical decision-making for AI systems in high-consequence sectors.</p>
+            <div class="expand-content" id="expand-fellowship">
+              <h4>Programme Overview</h4>
+              <p>The 16-week AI Governance Fellowship is a deep-dive programme designed for professionals working at the intersection of artificial intelligence and regulatory compliance. Fellows gain expertise in the EU AI Act, algorithmic accountability, and building responsible AI systems.</p>
+              <h4>Who It's For</h4>
+              <p>Data scientists, policy analysts, compliance officers, and technology leaders responsible for AI strategy and governance in regulated industries.</p>
+              <h4>Key Outcomes</h4>
+              <ul>
+                <li>Mastery of the EU AI Act and global AI governance frameworks</li>
+                <li>Practical experience in AI auditing and bias assessment</li>
+                <li>Published research or policy brief</li>
+                <li>Cross-sector fellowship network</li>
+              </ul>
+            </div>
+            <button type="button" class="expand-toggle btn btn-secondary" aria-expanded="false" aria-controls="expand-fellowship">Learn More</button>
+          </div>
+
+          <div class="program-card fade-in" tabindex="0">
+            <span class="program-badge">Certification</span>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><rect x="3" y="3" width="18" height="18" rx="2"/></svg>
+            </div>
+            <h3>Digital Resilience Certification</h3>
+            <p>Training in digital resilience, infrastructure protection, and operationalising risk frameworks — preparing organisations for emerging cyber threats.</p>
+            <div class="expand-content" id="expand-certification">
+              <h4>Programme Overview</h4>
+              <p>The 8-week Digital Resilience Certification programme prepares professionals to design, implement, and manage resilience strategies for critical digital infrastructure. The programme covers incident response planning, business continuity, and systems-level risk analysis.</p>
+              <h4>Who It's For</h4>
+              <p>Infrastructure engineers, security operations professionals, and risk leads responsible for maintaining organisational resilience in financial services, energy, and healthcare.</p>
+              <h4>Key Outcomes</h4>
+              <ul>
+                <li>Industry-recognised Digital Resilience Certification</li>
+                <li>Hands-on incident response simulation experience</li>
+                <li>Operational resilience planning toolkit</li>
+                <li>Access to IDR's employer network</li>
+              </ul>
+            </div>
+            <button type="button" class="expand-toggle btn btn-secondary" aria-expanded="false" aria-controls="expand-certification">Learn More</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== PIPELINE ======================== -->
+    <section class="pipeline" id="pipeline" aria-labelledby="pipeline-heading">
+      <div class="container">
+        <div class="pipeline-header fade-in">
+          <span class="section-label">Our Model</span>
+          <h2 class="section-title" id="pipeline-heading">The IDR Talent Pipeline</h2>
+          <p class="section-subtitle">
+            From classroom to deployment — our end-to-end pipeline develops, certifies, and places digital risk professionals in high-impact roles.
+          </p>
+        </div>
+
+        <div class="pipeline-track fade-in" role="list" aria-label="Pipeline stages">
+          <div class="pipeline-step" tabindex="0" role="listitem">
+            <div class="pipeline-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <h4>Train</h4>
+            <p>Structured bootcamps and academic-led programmes in digital risk.</p>
+          </div>
+
+          <div class="pipeline-step" tabindex="0" role="listitem">
+            <div class="pipeline-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h4>Hire</h4>
+            <p>Connecting trained talent with industry partners seeking digital risk expertise.</p>
+          </div>
+
+          <div class="pipeline-step" tabindex="0" role="listitem">
+            <div class="pipeline-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="2" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="7.76" y2="7.76"/><line x1="16.24" y1="16.24" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="6" y2="12"/><line x1="18" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="7.76" y2="16.24"/><line x1="16.24" y1="7.76" x2="19.07" y2="4.93"/></svg>
+            </div>
+            <h4>Innovate</h4>
+            <p>R&amp;D in AI governance, future risk models, and resilience frameworks.</p>
+          </div>
+
+          <div class="pipeline-step" tabindex="0" role="listitem">
+            <div class="pipeline-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4z"/></svg>
+            </div>
+            <h4>Deploy</h4>
+            <p>Placing certified practitioners into high-consequence roles across industry.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== INSIGHTS / BLOG ======================== -->
+    <section class="insights" id="insights" aria-labelledby="insights-heading">
+      <div class="container">
+        <div class="insights-header fade-in">
+          <span class="section-label">Knowledge Hub</span>
+          <h2 class="section-title" id="insights-heading">Latest Insights</h2>
+          <p class="section-subtitle">
+            Perspectives on emerging risk, regulatory change, and the evolving digital threat landscape.
+          </p>
+        </div>
+
+        <div class="insights-grid">
+          <article class="insight-card fade-in">
+            <div class="insight-image" aria-hidden="true">
+              <div class="insight-gradient" style="background: linear-gradient(135deg, #FF6A00, #cc5500);">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+              </div>
+            </div>
+            <div class="insight-body">
+              <span class="insight-tag">AI Risk</span>
+              <h3>AI Risk Trends Shaping 2026</h3>
+              <p>From hallucination to autonomous decision-making — understanding the risk vectors that will define the next wave of AI regulation.</p>
+              <div class="expand-content" id="expand-ai-risk">
+                <p>As AI systems grow more autonomous, the risk landscape is shifting from narrow technical failures to systemic societal impacts. Key trends shaping 2026 include:</p>
+                <ul>
+                  <li><strong>Agentic AI Risk</strong> — Autonomous AI agents making chained decisions without human oversight introduce cascading failure modes that traditional risk frameworks weren't designed to handle.</li>
+                  <li><strong>Hallucination in High-Stakes Contexts</strong> — AI-generated content in legal, medical, and financial domains is creating liability risks as organisations rely on outputs without adequate verification.</li>
+                  <li><strong>Regulatory Fragmentation</strong> — The EU AI Act, US executive orders, and UK pro-innovation frameworks are creating a complex compliance landscape for global organisations.</li>
+                  <li><strong>Supply Chain AI Risk</strong> — Third-party AI models embedded in critical business processes introduce opaque risk dependencies that are difficult to audit.</li>
+                </ul>
+                <p>Organisations that invest in AI governance capabilities now will be best positioned to navigate the regulatory and operational challenges ahead.</p>
+              </div>
+              <button type="button" class="expand-toggle read-more" aria-expanded="false" aria-controls="expand-ai-risk">Read More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+            </div>
+          </article>
+
+          <article class="insight-card fade-in">
+            <div class="insight-image" aria-hidden="true">
+              <div class="insight-gradient" style="background: linear-gradient(135deg, #1a1a1a, #333);">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+            </div>
+            <div class="insight-body">
+              <span class="insight-tag">Regulation</span>
+              <h3>Cybersecurity Regulations: NIS2 and Beyond</h3>
+              <p>A practical guide to the sweeping regulatory changes across the EU and UK — and what organisations need to do to prepare.</p>
+              <div class="expand-content" id="expand-nis2">
+                <p>The NIS2 Directive represents a watershed moment for cybersecurity regulation in Europe, significantly expanding the scope and enforcement of cybersecurity obligations. Key implications include:</p>
+                <ul>
+                  <li><strong>Expanded Scope</strong> — NIS2 now covers 18 sectors including energy, transport, healthcare, digital infrastructure, and public administration, bringing thousands of new organisations into regulatory scope.</li>
+                  <li><strong>Personal Liability</strong> — Senior management can now be held personally liable for cybersecurity failures, elevating cyber risk to a board-level concern.</li>
+                  <li><strong>Incident Reporting</strong> — A strict 24-hour early warning and 72-hour detailed reporting timeline for significant incidents requires robust detection and response capabilities.</li>
+                  <li><strong>Supply Chain Security</strong> — Organisations must assess and manage risks from their ICT supply chain, including third-party service providers and software vendors.</li>
+                </ul>
+                <p>In the UK, parallel regulatory developments through the NCSC and sector-specific regulators are creating similar obligations. Organisations operating across jurisdictions need a harmonised approach to compliance.</p>
+              </div>
+              <button type="button" class="expand-toggle read-more" aria-expanded="false" aria-controls="expand-nis2">Read More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+            </div>
+          </article>
+
+          <article class="insight-card fade-in">
+            <div class="insight-image" aria-hidden="true">
+              <div class="insight-gradient" style="background: linear-gradient(135deg, #FF6A00, #111);">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+              </div>
+            </div>
+            <div class="insight-body">
+              <span class="insight-tag">Governance</span>
+              <h3>Digital Governance for Critical Infrastructure</h3>
+              <p>How financial services and infrastructure operators are building governance models to address systemic digital risk.</p>
+              <div class="expand-content" id="expand-governance">
+                <p>Critical infrastructure organisations face unique challenges in digital governance, balancing operational continuity with evolving cyber threats. Key approaches emerging across the sector include:</p>
+                <ul>
+                  <li><strong>Integrated Risk Frameworks</strong> — Leading organisations are converging their operational, cyber, and technology risk functions into unified governance structures that provide holistic visibility.</li>
+                  <li><strong>Board-Level Cyber Oversight</strong> — Regulatory pressure is driving the creation of dedicated board committees for technology and cyber risk, with quantitative risk reporting becoming the standard.</li>
+                  <li><strong>Operational Resilience Testing</strong> — Scenario-based testing programmes — including red teaming, tabletop exercises, and live simulations — are becoming mandatory across financial services and energy sectors.</li>
+                  <li><strong>Third-Party Governance</strong> — As digital supply chains deepen, governance models must extend beyond organisational boundaries to cover cloud providers, managed service providers, and software vendors.</li>
+                </ul>
+                <p>IDR works with critical infrastructure operators to design and implement governance frameworks that meet regulatory requirements while remaining operationally practical.</p>
+              </div>
+              <button type="button" class="expand-toggle read-more" aria-expanded="false" aria-controls="expand-governance">Read More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== TESTIMONIALS ======================== -->
+    <section class="testimonials" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="testimonials-header fade-in">
+          <span class="section-label">What People Say</span>
+          <h2 class="section-title" id="testimonials-heading">Voices from Our Community</h2>
+          <p class="section-subtitle">
+            Hear from the professionals and organisations who have worked with IDR.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card fade-in">
+            <svg class="testimonial-quote-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10H14.017zM0 21v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151C7.563 6.068 6 8.789 6 11h4v10H0z"/></svg>
+            <p class="testimonial-text">"IDR prepared me for real-world cyber risk roles through hands-on projects and structured mentorship. The bootcamp was exactly what I needed to transition into the field."</p>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">SA</div>
+              <div class="testimonial-meta">
+                <cite class="author-name">Sarah Ahmed</cite>
+                <div class="author-role">Senior Risk Analyst, HSBC</div>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card fade-in">
+            <svg class="testimonial-quote-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10H14.017zM0 21v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151C7.563 6.068 6 8.789 6 11h4v10H0z"/></svg>
+            <p class="testimonial-text">"The AI Governance Fellowship gave me deep expertise in regulatory frameworks that I apply daily. IDR's approach combines rigorous theory with practical deployment."</p>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">JK</div>
+              <div class="testimonial-meta">
+                <cite class="author-name">James Kobani</cite>
+                <div class="author-role">AI Governance Lead, Deloitte</div>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card fade-in">
+            <svg class="testimonial-quote-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10H14.017zM0 21v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151C7.563 6.068 6 8.789 6 11h4v10H0z"/></svg>
+            <p class="testimonial-text">"We've hired multiple IDR graduates into our cybersecurity team. Their practitioners arrive deployment-ready with a strong grounding in frameworks like NIST and ISO 27001."</p>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">RP</div>
+              <div class="testimonial-meta">
+                <cite class="author-name">Rachel Patel</cite>
+                <div class="author-role">CISO, Barclays</div>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== COMMUNITY ======================== -->
+    <section class="community" id="community" aria-labelledby="community-heading">
+      <div class="container">
+        <div class="community-header fade-in">
+          <span class="section-label">Our Community</span>
+          <h2 class="section-title" id="community-heading">Who We Serve</h2>
+          <p class="community-text">
+            IDR exists for individuals and organisations committed to building capability in digital and cyber risk. Our community spans students entering the field, professionals seeking to upskill, and senior practitioners driving organisational resilience across financial services, critical infrastructure, and the public sector.
+          </p>
+        </div>
+
+        <div class="community-tags fade-in" role="list" aria-label="Community audiences">
+          <span class="community-tag" role="listitem" tabindex="0">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/></svg>
+            Students
+          </span>
+          <span class="community-tag" role="listitem" tabindex="0">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+            Early-Career Professionals
+          </span>
+          <span class="community-tag" role="listitem" tabindex="0">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M9 12l2 2 4-4"/></svg>
+            Risk Practitioners
+          </span>
+          <span class="community-tag" role="listitem" tabindex="0">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 7V5a4 4 0 0 0-8 0v2"/></svg>
+            Financial Sector Professionals
+          </span>
+          <span class="community-tag" role="listitem" tabindex="0">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Critical Infrastructure Experts
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== CONTACT ======================== -->
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info fade-in">
+            <span class="section-label">Get In Touch</span>
+            <h2 id="contact-heading">Ready to Shape the Future of Digital Risk?</h2>
+            <p>
+              Whether you're looking to train with us, hire our graduates, or explore a partnership — we'd love to hear from you. Reach out and a member of the IDR team will be in touch.
+            </p>
+            <div class="contact-detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:idr.institute@gmail.com">idr.institute@gmail.com</a>
+            </div>
+            <div class="contact-detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Mumbai, India
+            </div>
+          </div>
+
+          <form class="contact-form fade-in" id="contactForm" action="https://formspree.io/f/xgonyaeo" method="POST" novalidate aria-label="Contact form">
+            <div class="form-group">
+              <label for="contact-name">Full Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="Your full name" required autocomplete="name" aria-required="true">
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" name="email" placeholder="your@email.com" required autocomplete="email" aria-required="true">
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" placeholder="Tell us how we can help..." required aria-required="true"></textarea>
+            </div>
+            <div class="form-buttons">
+              <button type="submit" class="btn btn-primary" id="submitBtn" aria-label="Send your message">
+                Send Message
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4z"/></svg>
+              </button>
+              <button type="button" class="btn btn-secondary" id="registerBtn" aria-label="Register your interest">Register Interest</button>
+            </div>
+            <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+              ✓ Thank you! Your message has been received. We'll get back to you shortly.
+            </div>
+            <div class="form-error" id="formError" role="alert" aria-live="assertive">
+              ✗ Something went wrong. Please try again or email us directly.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo" aria-label="IDR Home">
+            <svg viewBox="0 0 100 100" width="32" height="32" aria-hidden="true">
+              <polygon points="50,10 90,30 50,50 10,30" fill="#FF6A00"/>
+              <polygon points="10,30 50,50 50,90 10,70" fill="#333"/>
+              <polygon points="50,50 90,30 90,70 50,90" fill="#CC5500"/>
+            </svg>
+            <span class="nav-logo-text">
+              <span class="logo-idr">IDR</span>
+              <span class="logo-full">Institute of Digital Risk</span>
+            </span>
+          </a>
+          <p>Training and deploying the next generation of digital risk professionals through industry-led education and innovation.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Programmes</h4>
+          <a href="#programs">Academy</a>
+          <a href="#innovation">Innovation Lab</a>
+          <a href="#programs">Advisory</a>
+          <a href="#pipeline">Talent Pipeline</a>
+        </div>
+        <div class="footer-col">
+          <h4>Community</h4>
+          <a href="#community">Students</a>
+          <a href="#community">Professionals</a>
+          <a href="#partners">Partners</a>
+          <a href="#contact">Careers</a>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <a href="#contact">Contact Us</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Twitter / X</a>
+          <a href="#">Newsletter</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Institute of Digital Risk. All rights reserved.</span>
+        <span>
+          <a href="#">Privacy Policy</a> &middot;
+          <a href="#">Terms of Service</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
